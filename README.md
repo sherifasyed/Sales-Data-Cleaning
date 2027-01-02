@@ -1,27 +1,44 @@
-SALES DATA CLEANING PROJECT
+# SALES DATA ANALYTICS INTERNSHIP PROJECT
 
-📌 Project Overview
-     This project focuses on cleaning and preparing a sales dataset as part of my Data Analytics Winter Internship. The main objective is to improve data quality by identifying and handling missing values, duplicate records, inconsistent entries, and formatting issues.
+## 📌 Project Overview
+This repository contains my weekly tasks and projects completed as part of my Data Analytics Internship. The project focuses on data cleaning, Excel functions, data analysis, and extracting meaningful insights from datasets.
 
-🎯 Objectives
-    Understand the structure of the sales dataset.
-    Identify missing and duplicate records.
-    Remove duplicate entries.
-    Handle missing values appropriately.
-    Correct inconsistent data and formatting.
-    Prepare a clean dataset for further analysis.
+## 🎯 Objectives
+- Understand and organise datasets.
+- Identify and handle missing values.
+- Check and manage duplicate records.
+- Perform data analysis using Excel.
+- Apply Excel formulas and functions.
+- Identify useful insights from data.
 
-🛠️ Tools Used
-    Microsoft Excel
-    Google Sheet
+## 🛠️ Tools Used
+- Microsoft Excel
+- Google Sheets
+- Python
+- GitHub
+- ChatGPT assistance
 
-📂 Project Files
-    sales_data_uncleaned.xlsx – Original sales dataset.
-    sales_data_cleaned.xlsx – Cleaned sales dataset.
-    sales_data_Cleaning_Report.docx – Project documentation.
+## 📂 Weekly Tasks
 
-📊 Outcome
-    Successfully prepared a cleaned sales dataset by addressing data quality issues. The cleaned dataset is ready for further exploration and analysis in the upcoming internship tasks.
+### Week 1 – Data Collection and Cleaning
+- Collected and reviewed the sales dataset.
+- Identified missing values and duplicate records.
+- Cleaned and organised the dataset.
+- Prepared the cleaned dataset for further analysis.
 
-Task: Week 1 – Data Collection and Cleaning
+### Week 2 – Sales Data Analysis
+- Analysed the cleaned sales dataset.
+- Applied Excel formulas such as SUM, AVERAGE, COUNTIF and SUMIF.
+- Used VLOOKUP and IF functions.
+- Identified highest and lowest sales.
+- Created summary tables for regional and category-wise sales.
+- Extracted meaningful sales insights.
 
+## 📊 Project Outcome
+Successfully completed data cleaning and sales analysis tasks using Microsoft Excel. Gained practical experience in handling datasets, applying formulas, and understanding sales performance.
+
+## 📚 Learning Outcomes
+- Improved data cleaning skills.
+- Gained practical knowledge of Excel functions.
+- Developed analytical and problem-solving skills.
+- Learned to organise and maintain projects using GitHub.
